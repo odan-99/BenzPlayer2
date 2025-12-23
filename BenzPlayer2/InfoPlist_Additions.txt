@@ -1,0 +1,27 @@
+# Info.plist Keys to Add
+
+<key>NSAppleMusicUsageDescription</key>
+<string>このアプリは音楽ライブラリへのアクセスを利用して、あなたのライブラリから楽曲を再生・管理します。</string>
+
+1) Privacy - Media & Apple Music Usage Description (NSAppleMusicUsageDescription)
+   String value: このアプリは車載スピーカーで音楽を再生するために、あなたのミュージックライブラリへのアクセスを必要とします。
+
+2) Required background modes (UIBackgroundModes) — optional if you want playback in background  
+   Array item: audio
+
+3) Application requires iPhone environment (LSRequiresIPhoneOS) — default true for iOS apps.
+
+---
+
+If you use a raw Info.plist file, insert the following XML snippet inside the top-level `<dict>` element:
+
+```xml
+<!-- Music library permission -->
+<key>NSAppleMusicUsageDescription</key>
+<string>このアプリは車載スピーカーで音楽を再生するために、あなたのミュージックライブラリへのアクセスを必要とします。</string>
+
+<!-- Background audio (optional) -->
+<key>UIBackgroundModes</key>
+<array>
+    <string>audio</string>
+</array>

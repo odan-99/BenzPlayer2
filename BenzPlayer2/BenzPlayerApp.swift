@@ -1,14 +1,14 @@
 //
-//  BenzPlayer2App.swift
-//  BenzPlayer2
+//  BenzPlayerApp.swift
+//  BenzPlayer
 //
-//  Created by Yoshiki Shinozaki on 2025/12/22.
+//  Created by Yoshiki Shinozaki on 2025/12/19.
 //
 
 import SwiftUI
 
 @main
-struct BenzPlayer2App: App {
+struct BenzPlayerApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
